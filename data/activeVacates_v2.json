@@ -1,6 +1,20 @@
 [
  {
 	"Borough Name": "Bronx",
+	"Complaint Number": "2455265",
+	"BIN": 2049406,
+	"Disposition Code": "Y3",
+	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
+	"Disposition Category": "Partial Vacate",
+	"Last Disposition Date": "11/28/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 211,
+	"Address": "2198 CRUGER AVENUE",
+	"Latitude": 40.8563,
+	"Longitude": -73.86635
+ },
+ {
+	"Borough Name": "Bronx",
 	"Complaint Number": "2455236",
 	"BIN": 2010881,
 	"Disposition Code": "Y3",
