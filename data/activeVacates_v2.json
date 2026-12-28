@@ -1,6 +1,34 @@
 [
  {
 	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A95369",
+	"BIN": 3000631,
+	"Disposition Code": "Y1",
+	"Disposition Code Description": "FULL VACATE ORDER ISSUED F ",
+	"Disposition Category": "Full Vacate",
+	"Last Disposition Date": "12/27/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 302,
+	"Address": "84 HOYT STREET",
+	"Latitude": 40.6881,
+	"Longitude": -73.98704
+ },
+ {
+	"Borough Name": "Queens",
+	"Complaint Number": "4A63423",
+	"BIN": 4258308,
+	"Disposition Code": "Y1",
+	"Disposition Code Description": "FULL VACATE ORDER ISSUED F ",
+	"Disposition Category": "Full Vacate",
+	"Last Disposition Date": "12/27/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 412,
+	"Address": "109-14 SUTPHIN BOULEVARD",
+	"Latitude": 40.69136,
+	"Longitude": -73.79821
+ },
+ {
+	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A95238",
 	"BIN": 3050597,
 	"Disposition Code": "Y1",
