@@ -1,6 +1,76 @@
 [
  {
 	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A94902",
+	"BIN": 3325746,
+	"Disposition Code": "Y3",
+	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
+	"Disposition Category": "Partial Vacate",
+	"Last Disposition Date": "12/28/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 301,
+	"Address": "970 GRAND ST",
+	"Latitude": 40.71273,
+	"Longitude": -73.93585
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A95558",
+	"BIN": 3171888,
+	"Disposition Code": "Y3",
+	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
+	"Disposition Category": "Partial Vacate",
+	"Last Disposition Date": "12/28/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 312,
+	"Address": "1272 EAST 9 STREET",
+	"Latitude": 40.61805,
+	"Longitude": -73.96616
+ },
+ {
+	"Borough Name": "Brooklyn",
+	"Complaint Number": "3A92651",
+	"BIN": 3189200,
+	"Disposition Code": "Y3",
+	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
+	"Disposition Category": "Partial Vacate",
+	"Last Disposition Date": "12/28/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 313,
+	"Address": "3844 NAUTILUS AVENUE",
+	"Latitude": 40.5755,
+	"Longitude": -74.00706
+ },
+ {
+	"Borough Name": "Manhattan",
+	"Complaint Number": "1745822",
+	"BIN": 1090475,
+	"Disposition Code": "Y3",
+	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
+	"Disposition Category": "Partial Vacate",
+	"Last Disposition Date": "12/28/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 101,
+	"Address": "23 PARK ROW",
+	"Latitude": 40.7113,
+	"Longitude": -74.00741
+ },
+ {
+	"Borough Name": "Queens",
+	"Complaint Number": "4A42256",
+	"BIN": 4124502,
+	"Disposition Code": "Y3",
+	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
+	"Disposition Category": "Partial Vacate",
+	"Last Disposition Date": "12/28/2026",
+	"Last Disposition Year": 2026,
+	"Community Board": 411,
+	"Address": "194-19 45 AVENUE",
+	"Latitude": 40.7561,
+	"Longitude": -73.7866
+ },
+ {
+	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A95369",
 	"BIN": 3000631,
 	"Disposition Code": "Y1",
@@ -40,20 +110,6 @@
 	"Address": "185 QUINCY STREET",
 	"Latitude": 40.68685,
 	"Longitude": -73.95361
- },
- {
-	"Borough Name": "Bronx",
-	"Complaint Number": "2457142",
-	"BIN": 2130726,
-	"Disposition Code": "Y1",
-	"Disposition Code Description": "FULL VACATE ORDER ISSUED F ",
-	"Disposition Category": "Full Vacate",
-	"Last Disposition Date": "12/24/2026",
-	"Last Disposition Year": 2026,
-	"Community Board": 203,
-	"Address": "1525 BRYANT AVENUE",
-	"Latitude": 40.8336,
-	"Longitude": -73.88715
  },
  {
 	"Borough Name": "Bronx",
@@ -1386,20 +1442,6 @@
 	"Longitude": -73.97414
  },
  {
-	"Borough Name": "Manhattan",
-	"Complaint Number": "1743930",
-	"BIN": 1063921,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "12/9/2026",
-	"Last Disposition Year": 2026,
-	"Community Board": 112,
-	"Address": "4240 BROADWAY",
-	"Latitude": 40.84959,
-	"Longitude": -73.93588
- },
- {
 	"Borough Name": "Queens",
 	"Complaint Number": "4359146",
 	"BIN": 4449499,
@@ -2378,20 +2420,6 @@
 	"Address": "990 SUMMIT AVENUE",
 	"Latitude": 40.83268,
 	"Longitude": -73.93021
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3A91355",
-	"BIN": 3049309,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "11/27/2026",
-	"Last Disposition Year": 2026,
-	"Community Board": 303,
-	"Address": "23 PULASKI STREET",
-	"Latitude": 40.69243,
-	"Longitude": -73.95074
  },
  {
 	"Borough Name": "Brooklyn",
@@ -32018,20 +32046,6 @@
 	"Longitude": -73.72853
  },
  {
-	"Borough Name": "Bronx",
-	"Complaint Number": "2361907",
-	"BIN": 2050129,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "9/18/2025",
-	"Last Disposition Year": 2025,
-	"Community Board": 211,
-	"Address": "2333 MATTHEWS AVENUE",
-	"Latitude": 40.86068,
-	"Longitude": -73.86302
- },
- {
 	"Borough Name": "Brooklyn",
 	"Complaint Number": "3A29946",
 	"BIN": 3330107,
@@ -32576,20 +32590,6 @@
 	"Address": "778 11 AVENUE",
 	"Latitude": 40.76847,
 	"Longitude": -73.99198
- },
- {
-	"Borough Name": "Queens",
-	"Complaint Number": "4A10190",
-	"BIN": 4113452,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "9/11/2025",
-	"Last Disposition Year": 2025,
-	"Community Board": 407,
-	"Address": "144-29 37 AVENUE",
-	"Latitude": 40.76415,
-	"Longitude": -73.82192
  },
  {
 	"Borough Name": "Queens",
@@ -51842,20 +51842,6 @@
 	"Longitude": -73.87905
  },
  {
-	"Borough Name": "Queens",
-	"Complaint Number": "4969171",
-	"BIN": 4031215,
-	"Disposition Code": "Y1",
-	"Disposition Code Description": "FULL VACATE ORDER ISSUED F ",
-	"Disposition Category": "Full Vacate",
-	"Last Disposition Date": "8/15/2024",
-	"Last Disposition Year": 2024,
-	"Community Board": 402,
-	"Address": "40-19 59 STREET",
-	"Latitude": 40.74474,
-	"Longitude": -73.90556
- },
- {
 	"Borough Name": "Staten Island",
 	"Complaint Number": "5185710",
 	"BIN": 5025853,
@@ -56656,20 +56642,6 @@
 	"Address": "93-33 207 STREET",
 	"Latitude": 40.71592,
 	"Longitude": -73.75411
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3963207",
-	"BIN": 3379523,
-	"Disposition Code": "Y1",
-	"Disposition Code Description": "FULL VACATE ORDER ISSUED F ",
-	"Disposition Category": "Full Vacate",
-	"Last Disposition Date": "6/3/2024",
-	"Last Disposition Year": 2024,
-	"Community Board": 316,
-	"Address": "1342 HERKIMER STREET",
-	"Latitude": 40.67722,
-	"Longitude": -73.90914
  },
  {
 	"Borough Name": "Queens",
@@ -81774,20 +81746,6 @@
 	"Longitude": -73.93446
  },
  {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3933892",
-	"BIN": 3224132,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "11/5/2023",
-	"Last Disposition Year": 2023,
-	"Community Board": 318,
-	"Address": "1106 REMSEN AVENUE",
-	"Latitude": 40.64191,
-	"Longitude": -73.90843
- },
- {
 	"Borough Name": "Bronx",
 	"Complaint Number": "2379719",
 	"BIN": 2073429,
@@ -82290,20 +82248,6 @@
 	"Address": "25 JEROME STREET",
 	"Latitude": 40.6816,
 	"Longitude": -73.88858
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3933237",
-	"BIN": 3811825,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "10/31/2023",
-	"Last Disposition Year": 2023,
-	"Community Board": 315,
-	"Address": "2461 EAST 12 STREET",
-	"Latitude": 40.59028,
-	"Longitude": -73.95869
  },
  {
 	"Borough Name": "Queens",
@@ -106666,20 +106610,6 @@
 	"Longitude": -73.95927
  },
  {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3869095",
-	"BIN": 3057257,
-	"Disposition Code": "Y1",
-	"Disposition Code Description": "FULL VACATE ORDER ISSUED F ",
-	"Disposition Category": "Full Vacate",
-	"Last Disposition Date": "8/18/2022",
-	"Last Disposition Year": 2022,
-	"Community Board": 302,
-	"Address": "1063 FULTON STREET",
-	"Latitude": 40.68215,
-	"Longitude": -73.95921
- },
- {
 	"Borough Name": "Queens",
 	"Complaint Number": "4891538",
 	"BIN": 4311372,
@@ -126866,20 +126796,6 @@
 	"Address": "772 EAST 175 STREET",
 	"Latitude": 40.84092,
 	"Longitude": -73.89095
- },
- {
-	"Borough Name": "Bronx",
-	"Complaint Number": "2331471",
-	"BIN": 2079681,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "2/11/2022",
-	"Last Disposition Year": 2022,
-	"Community Board": 210,
-	"Address": "1064 BRINSMADE AVENUE",
-	"Latitude": 40.83045,
-	"Longitude": -73.83139
  },
  {
 	"Borough Name": "Bronx",
@@ -164150,20 +164066,6 @@
 	"Longitude": -73.89763
  },
  {
-	"Borough Name": "Manhattan",
-	"Complaint Number": "1396888",
-	"BIN": 1064864,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "1/22/2019",
-	"Last Disposition Year": 2019,
-	"Community Board": 112,
-	"Address": "514 WEST 211 STREET",
-	"Latitude": 40.86714,
-	"Longitude": -73.91795
- },
- {
 	"Borough Name": "Brooklyn",
 	"Complaint Number": "3683436",
 	"BIN": 3121037,
@@ -168166,20 +168068,6 @@
 	"Address": "163-37 87 STREET",
 	"Latitude": 40.65093,
 	"Longitude": -73.84333
- },
- {
-	"Borough Name": "Brooklyn",
-	"Complaint Number": "3644252",
-	"BIN": 3192141,
-	"Disposition Code": "Y3",
-	"Disposition Code Description": "PARTIAL VACATE ORDER ISSUED P ",
-	"Disposition Category": "Partial Vacate",
-	"Last Disposition Date": "3/30/2018",
-	"Last Disposition Year": 2018,
-	"Community Board": 315,
-	"Address": "2034 EAST 9 STREET",
-	"Latitude": 40.5996,
-	"Longitude": -73.96266
  },
  {
 	"Borough Name": "Bronx",
